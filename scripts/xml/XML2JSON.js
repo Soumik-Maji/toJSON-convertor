@@ -39,7 +39,7 @@ export class XML2JSON {
      */
     constructor(passedKey) {
         if (passedKey !== constructorKey)
-            HTMLOutput.showError("Cannot call XML2JSON with 'new'. Call static function from().");
+            throw new Error("Cannot call XML2JSON with 'new'. Call static function from().");
         return this;
     }
 
@@ -80,7 +80,7 @@ export class XML2JSON {
     static #validateWellFormedness(dom) {
         const errorDOM = dom.getElementsByTagName("parsererror");
         if (errorDOM.length > 0)
-            HTMLOutput.showError(`\nError in parsing XML : ${errorDOM[0].textContent}`);
+            throw new Error(`\nError in parsing XML : ${errorDOM[0].textContent}`);
     }
 
     /**
