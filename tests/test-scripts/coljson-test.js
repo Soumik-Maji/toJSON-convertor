@@ -2,11 +2,14 @@ import { COLUMNARJSON2JSON } from "../../scripts/json/COLUMNARJSON2JSON.js";
 import { JSON2JSON } from "../../scripts/json/JSON2JSON.js";
 
 export async function columnarjsontest() {
+  // test0();
   matchCheck(test1);
   matchCheck(test2);
   matchCheck(test3);
   matchCheck(test4);
 }
+
+function test0() { new COLUMNARJSON2JSON(Symbol("JSON2JSON")); }
 
 function matchCheck(fn) {
   const match = `[{"Serial Number":3,"Job Name":"child psychotherapist","Frequency":null,"Status":null},{"Serial Number":4,"Job Name":"software engineer","Frequency":"weekly","Status":"in progress"},{"Serial Number":null,"Job Name":"chartered loss adjuster","Frequency":"hourly","Status":"in progress"}]`;
