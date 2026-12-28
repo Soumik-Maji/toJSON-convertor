@@ -30,6 +30,8 @@ export class JSON2JSON {
         return this;
     }
 
+    get data() { return this.#data; }
+
     /**
      * Initializes instance & takes string for conversion
      * @param {string} jsonString
@@ -38,7 +40,7 @@ export class JSON2JSON {
      */
     static from(jsonString) {
         ParserValidator.validateDataType(jsonString, ParserValidator.dataTypes.string);
-        const tmpObj = new JSON2JSON(constructorKey);
+        const tmpObj = new this(constructorKey);
         tmpObj.#data = jsonString;
         return tmpObj;
     }
