@@ -1,6 +1,13 @@
 1. [DONE] change all occurences of HTMLoutput to throw new Error()
 2. [DONE] decouple convertor & data reader
 
-3. [LATER ADDITION] add some way to read from command line as well
-4. [LATER ADDITION] add HTML parsing (handle all cases of - mulitple tables, merged columns & rows, etc.)
-5. [LATER ADDITION] add YAML parsing (complex due to it's indentation syntax)
+3. [NO NEED AS OF NOW] add some way to read from command line as well
+
+4. [LATER ADDITION] add NDJSON parsing (new line delimited single jsons)
+5. [LATER ADDITION] add ColumnarJson parsing (assume standard columnar format)
+6. [LATER ADDITION] add FixedWidth parsing (pass a list of lengths[int] to it)
+7. [LATER ADDITION] add HTML parsing (handle all cases of - mulitple tables, merged columns & rows, etc.)
+
+8. [LATER ADDITION] add SQL parsing (reading is impossible sync for Exporter only)
+
+1000. [LATER ADDITION] add YAML parsing (complex due to it's indentation syntax)
