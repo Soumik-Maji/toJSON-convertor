@@ -161,7 +161,7 @@ export class CSV2JSON {
                     console.warn("Column name is empty. Changed it to 'missing_header'")
                     return "missing_header";
                 }
-                return item.toLowerCase()
+                return item
             });
 
             // handling duplicates in header row [keys of objects]
